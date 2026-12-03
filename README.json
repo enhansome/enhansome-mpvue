@@ -223,7 +223,7 @@
             "open_issues": 1,
             "owner": "KuangPF",
             "repo": "mpvue-weui",
-            "stars": 1436,
+            "stars": 1435,
             "topics": [
               "mpvue",
               "vue",
@@ -250,7 +250,7 @@
             "open_issues": 24,
             "owner": "Rychou",
             "repo": "mpvue-vant",
-            "stars": 398,
+            "stars": 397,
             "topics": []
           },
           "first_seen": "2026-08-28T18:38:27.198Z"
@@ -572,7 +572,7 @@
             "open_issues": 19,
             "owner": "F-loat",
             "repo": "ithome-lite",
-            "stars": 526,
+            "stars": 525,
             "topics": [
               "demo",
               "ithome",
@@ -652,7 +652,7 @@
             "open_issues": 1,
             "owner": "zz570557024",
             "repo": "vue-mpvue-ChatRobot",
-            "stars": 266,
+            "stars": 265,
             "topics": [
               "chat",
               "echarts",
@@ -919,7 +919,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T02:11:37.509Z",
+    "last_updated": "2026-12-03T07:04:43.081Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to mpvue",
